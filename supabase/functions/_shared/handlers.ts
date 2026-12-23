@@ -913,7 +913,7 @@ async function uploadImage(ctx: Ctx, body: any) {
 
 // ---------- 그림 만들기 ----------
 
-const DRAW_MODEL = 'gemini-3-pro-image'
+const DRAW_MODEL = 'gemini-3.1-flash-image'
 
 // 화풍 글과 기준 그림은 서버에 고정해 두고, 학생이 적은 장면 설명만 끼워 넣는다.
 async function drawImage(ctx: Ctx, body: any) {
