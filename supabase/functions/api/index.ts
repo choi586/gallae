@@ -80,6 +80,7 @@ Deno.serve(async (req: Request) => {
       storage,
       studentToken: req.headers.get('x-gallae-token'),
       isTeacher: await isTeacher(req.headers.get('x-gallae-teacher'), req.headers.get('apikey')),
+      googleKey: Deno.env.get('GOOGLE_API_KEY') ?? null,
       // 매일 도는 예약 실행(cleanup)은 CRON_SECRET으로 확인한다.
       isCron: !!Deno.env.get('CRON_SECRET') && req.headers.get('x-gallae-cron') === Deno.env.get('CRON_SECRET'),
     })

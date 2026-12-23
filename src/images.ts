@@ -168,3 +168,13 @@ export async function addImage(file: File, kind: 'bg' | 'char'): Promise<{ id: s
     return { error: errorText(e) }
   }
 }
+
+// 장면 설명을 서버로 보내 그림을 만든다. 화풍은 서버가 작품에 맞춰 고정한다.
+export async function drawImage(text: string): Promise<{ id: string } | { error: string }> {
+  try {
+    const res = await call<{ id: string; status: ImageStatus }>('drawImage', { text, room_id: roomId }, auth)
+    return { id: res.id }
+  } catch (e) {
+    return { error: errorText(e) }
+  }
+}

@@ -1402,3 +1402,7 @@ details summary {
   border-radius: 8px;
   background: #fff;
 }
+
+/* 그림 만들기 */
+.draw { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+.draw textarea { width: 100%; resize: vertical; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; word-break: keep-all; }

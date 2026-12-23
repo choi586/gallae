@@ -114,6 +114,7 @@ export function localApi(env: Record<string, string>): Plugin {
             storage,
             studentToken: typeof student === 'string' ? student : null,
             isTeacher: typeof teacher === 'string' && teacherTokens.has(teacher),
+            googleKey: env.DEV_GOOGLE_API_KEY || process.env.GOOGLE_API_KEY || null,
           })
           send(200, result)
         } catch (e) {

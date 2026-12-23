@@ -17,7 +17,7 @@ export type RoomChoice = {
 }
 export type RoomGroup = { id: string; name: string; students: RoomStudent[]; choices: RoomChoice[] }
 
-type Photo = { id: string; kind: 'bg' | 'char'; status: 'pending' | 'approved'; nickname: string; group_name: string; url: string }
+type Photo = { id: string; kind: 'bg' | 'char'; status: 'pending' | 'approved'; prompt?: string; nickname: string; group_name: string; url: string }
 
 const time = (iso: string | null) =>
   iso ? new Date(iso).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' }) : '-'
@@ -74,8 +74,9 @@ export function PhotoReview({ roomId, auth, onError }: { roomId: string; auth: A
         <img src={p.url} alt={`${p.nickname}의 ${p.kind === 'bg' ? '배경' : '인물'} 사진`} loading="lazy" />
       </button>
       <span className="hint">
-        {p.group_name} · {p.nickname} · {p.kind === 'bg' ? '배경' : '인물'}
+        {p.group_name} · {p.nickname} · {p.prompt ? '만든 그림' : p.kind === 'bg' ? '배경' : '인물'}
       </span>
+      {p.prompt && <span className="hint">“{p.prompt}”</span>}
       <div className="row">
         {p.status === 'pending' && (
           <button className="btn small" disabled={busy} onClick={() => review([p.id], 'approve')}>

@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import type { Problem } from '../check'
-import { addImage, deleteImage, useImage, useImageUrl } from '../images'
+import { addImage, deleteImage, drawImage, useImage, useImageUrl } from '../images'
 import { ART_GROUPS, BACKGROUNDS, BackgroundArt, findArt, type ArtGroup } from '../presets'
 import { LIMITS, newScene, type Branch, type Scene } from '../types'
 import type { Cursor } from './Player'
@@ -58,6 +58,46 @@ function UploadButton({
   )
 }
 
+// 장면을 글로 적으면 작품의 화풍으로 그림을 만든다.
+function DrawBox({ onDone }: { onDone: (id: string) => void }) {
+  const [text, setText] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+  const draw = async () => {
+    setBusy(true)
+    setError('')
+    const result = await drawImage(text.trim())
+    setBusy(false)
+    if ('error' in result) return setError(result.error)
+    setText('')
+    onDone(result.id)
+  }
+  return (
+    <div className="draw">
+      <label className="field">
+        <span>그림 만들기</span>
+        <textarea
+          rows={2}
+          maxLength={LIMITS.drawChars}
+          placeholder="어떤 장면인지 적어요. 예: 비 오는 운동장에 혼자 서 있는 서윤"
+          value={text}
+          disabled={busy}
+          onChange={(e) => setText(e.target.value)}
+        />
+      </label>
+      <div className="row">
+        <button className="btn" disabled={busy || text.trim().length < 4} onClick={draw}>
+          {busy ? '만드는 중… 30초쯤 걸려요' : '이 장면 그리기'}
+        </button>
+        <span className="count">
+          {text.length}/{LIMITS.drawChars}
+        </span>
+      </div>
+      {error && <p className="error">{error}</p>}
+    </div>
+  )
+}
+
 // 16:9로 잘린 사진에서 보이는 위치를 끌어서 조정
 function BgPositioner({ id, x, y, onChange }: { id: string; x: number; y: number; onChange: (x: number, y: number) => void }) {
   const url = useImageUrl(id)
@@ -92,7 +132,7 @@ function BgPositioner({ id, x, y, onChange }: { id: string; x: number; y: number
 function PhotoNote({ id }: { id: string }) {
   const { status } = useImage(id)
   if (status === 'pending') return <p className="hint">선생님이 확인하면 모둠 작품에 나와요. 그 전에는 나에게만 보여요.</p>
-  if (status === 'rejected') return <p className="error">선생님이 이 사진을 돌려보냈어요. 다른 사진을 골라 주세요.</p>
+  if (status === 'rejected') return <p className="error">선생님이 이 그림을 돌려보냈어요. 다른 그림을 골라 주세요.</p>
   return null
 }
 
@@ -239,6 +279,7 @@ export function Editor({ branch, selectedId, problems, onCursor, updateScene, ad
               onDone={(id) => setBg({ kind: 'image', id, x: 50, y: 50 })}
             />
             <p className="hint">{PHOTO_NOTICE}</p>
+            <DrawBox onDone={(id) => setBg({ kind: 'image', id, x: 50, y: 50 })} />
           </>
         )}
       </section>

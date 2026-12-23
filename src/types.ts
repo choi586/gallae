@@ -46,6 +46,7 @@ export const LIMITS = {
   speakerChars: 10,
   imageLongSide: 1280,
   imageBytes: 2 * 1024 * 1024,
+  drawChars: 120,
 } as const
 
 export function newId(): string {
