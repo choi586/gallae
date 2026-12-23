@@ -1,0 +1,86 @@
+{
+  "jobs": 4,
+  "tasks": [
+    {
+      "id": "bg-classroom",
+      "promptFiles": [
+        "prompts/bg-classroom.md"
+      ],
+      "image": "raw/bg-classroom.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "bg-hallway",
+      "promptFiles": [
+        "prompts/bg-hallway.md"
+      ],
+      "image": "raw/bg-hallway.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "bg-yard",
+      "promptFiles": [
+        "prompts/bg-yard.md"
+      ],
+      "image": "raw/bg-yard.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "bg-room",
+      "promptFiles": [
+        "prompts/bg-room.md"
+      ],
+      "image": "raw/bg-room.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "bg-street",
+      "promptFiles": [
+        "prompts/bg-street.md"
+      ],
+      "image": "raw/bg-street.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "char-student1",
+      "promptFiles": [
+        "prompts/char-student1.md"
+      ],
+      "image": "raw/char-student1.png",
+      "ar": "3:4",
+      "quality": "normal"
+    },
+    {
+      "id": "char-student2",
+      "promptFiles": [
+        "prompts/char-student2.md"
+      ],
+      "image": "raw/char-student2.png",
+      "ar": "3:4",
+      "quality": "normal"
+    },
+    {
+      "id": "char-student3",
+      "promptFiles": [
+        "prompts/char-student3.md"
+      ],
+      "image": "raw/char-student3.png",
+      "ar": "3:4",
+      "quality": "normal"
+    },
+    {
+      "id": "char-adult",
+      "promptFiles": [
+        "prompts/char-adult.md"
+      ],
+      "image": "raw/char-adult.png",
+      "ar": "3:4",
+      "quality": "normal"
+    }
+  ]
+}

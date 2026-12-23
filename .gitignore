@@ -1,0 +1,11 @@
+node_modules
+dist
+.localdb
+.localfiles
+dist-pages
+.env.development
+art/raw
+art/v2/raw
+*.log
+.DS_Store
+supabase/.temp

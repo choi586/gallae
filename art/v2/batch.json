@@ -1,0 +1,545 @@
+{
+ "jobs": 4,
+ "tasks": [
+  {
+   "id": "p1",
+   "promptFiles": [
+    "prompts/p1.md"
+   ],
+   "image": "raw/p1.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "p2",
+   "promptFiles": [
+    "prompts/p2.md"
+   ],
+   "image": "raw/p2.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "p3",
+   "promptFiles": [
+    "prompts/p3.md"
+   ],
+   "image": "raw/p3.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "p4",
+   "promptFiles": [
+    "prompts/p4.md"
+   ],
+   "image": "raw/p4.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "p5",
+   "promptFiles": [
+    "prompts/p5.md"
+   ],
+   "image": "raw/p5.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "p6",
+   "promptFiles": [
+    "prompts/p6.md"
+   ],
+   "image": "raw/p6.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-classroom",
+   "promptFiles": [
+    "prompts/l-classroom.md"
+   ],
+   "image": "raw/l-classroom.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-classroom-eve",
+   "promptFiles": [
+    "prompts/l-classroom-eve.md"
+   ],
+   "image": "raw/l-classroom-eve.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-hallway",
+   "promptFiles": [
+    "prompts/l-hallway.md"
+   ],
+   "image": "raw/l-hallway.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-library",
+   "promptFiles": [
+    "prompts/l-library.md"
+   ],
+   "image": "raw/l-library.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-science",
+   "promptFiles": [
+    "prompts/l-science.md"
+   ],
+   "image": "raw/l-science.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-yard",
+   "promptFiles": [
+    "prompts/l-yard.md"
+   ],
+   "image": "raw/l-yard.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-roof",
+   "promptFiles": [
+    "prompts/l-roof.md"
+   ],
+   "image": "raw/l-roof.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-stairs",
+   "promptFiles": [
+    "prompts/l-stairs.md"
+   ],
+   "image": "raw/l-stairs.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-gate",
+   "promptFiles": [
+    "prompts/l-gate.md"
+   ],
+   "image": "raw/l-gate.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-staff",
+   "promptFiles": [
+    "prompts/l-staff.md"
+   ],
+   "image": "raw/l-staff.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-storage",
+   "promptFiles": [
+    "prompts/l-storage.md"
+   ],
+   "image": "raw/l-storage.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-busstop",
+   "promptFiles": [
+    "prompts/l-busstop.md"
+   ],
+   "image": "raw/l-busstop.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-alley",
+   "promptFiles": [
+    "prompts/l-alley.md"
+   ],
+   "image": "raw/l-alley.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-room",
+   "promptFiles": [
+    "prompts/l-room.md"
+   ],
+   "image": "raw/l-room.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-store",
+   "promptFiles": [
+    "prompts/l-store.md"
+   ],
+   "image": "raw/l-store.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "l-park",
+   "promptFiles": [
+    "prompts/l-park.md"
+   ],
+   "image": "raw/l-park.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-walk",
+   "promptFiles": [
+    "prompts/c-walk.md"
+   ],
+   "image": "raw/c-walk.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-write",
+   "promptFiles": [
+    "prompts/c-write.md"
+   ],
+   "image": "raw/c-write.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-talk",
+   "promptFiles": [
+    "prompts/c-talk.md"
+   ],
+   "image": "raw/c-talk.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-run",
+   "promptFiles": [
+    "prompts/c-run.md"
+   ],
+   "image": "raw/c-run.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-hide",
+   "promptFiles": [
+    "prompts/c-hide.md"
+   ],
+   "image": "raw/c-hide.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-window",
+   "promptFiles": [
+    "prompts/c-window.md"
+   ],
+   "image": "raw/c-window.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-dohyun",
+   "promptFiles": [
+    "prompts/c-dohyun.md"
+   ],
+   "image": "raw/c-dohyun.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-surprise",
+   "promptFiles": [
+    "prompts/c-surprise.md"
+   ],
+   "image": "raw/c-surprise.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-teacher",
+   "promptFiles": [
+    "prompts/c-teacher.md"
+   ],
+   "image": "raw/c-teacher.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-stranger",
+   "promptFiles": [
+    "prompts/c-stranger.md"
+   ],
+   "image": "raw/c-stranger.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-crowd",
+   "promptFiles": [
+    "prompts/c-crowd.md"
+   ],
+   "image": "raw/c-crowd.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "c-sit",
+   "promptFiles": [
+    "prompts/c-sit.md"
+   ],
+   "image": "raw/c-sit.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-notebook",
+   "promptFiles": [
+    "prompts/o-notebook.md"
+   ],
+   "image": "raw/o-notebook.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-closed",
+   "promptFiles": [
+    "prompts/o-closed.md"
+   ],
+   "image": "raw/o-closed.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-glass",
+   "promptFiles": [
+    "prompts/o-glass.md"
+   ],
+   "image": "raw/o-glass.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-pot",
+   "promptFiles": [
+    "prompts/o-pot.md"
+   ],
+   "image": "raw/o-pot.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-note",
+   "promptFiles": [
+    "prompts/o-note.md"
+   ],
+   "image": "raw/o-note.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-clock",
+   "promptFiles": [
+    "prompts/o-clock.md"
+   ],
+   "image": "raw/o-clock.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-rain",
+   "promptFiles": [
+    "prompts/o-rain.md"
+   ],
+   "image": "raw/o-rain.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-night",
+   "promptFiles": [
+    "prompts/o-night.md"
+   ],
+   "image": "raw/o-night.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-door",
+   "promptFiles": [
+    "prompts/o-door.md"
+   ],
+   "image": "raw/o-door.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-locker",
+   "promptFiles": [
+    "prompts/o-locker.md"
+   ],
+   "image": "raw/o-locker.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  },
+  {
+   "id": "o-torn",
+   "promptFiles": [
+    "prompts/o-torn.md"
+   ],
+   "image": "raw/o-torn.png",
+   "ar": "16:9",
+   "quality": "2k",
+   "ref": [
+    "raw/_key.png"
+   ]
+  }
+ ]
+}

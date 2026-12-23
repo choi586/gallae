@@ -1,0 +1,7 @@
+# 갈래 Supabase 설정
+project_id = "gallae"
+
+# 학생은 Supabase 로그인이 없으므로 함수 앞단의 JWT 검사는 끄고,
+# 함수 안에서 학생 토큰과 선생님 로그인을 직접 확인한다.
+[functions.api]
+verify_jwt = false
